@@ -1,4 +1,3 @@
-# CMake options that control the build
 
 These may be set on the cmake command line or with one of the cmake frontend tools included with cmake(ccmake or cmake-gui)
 
