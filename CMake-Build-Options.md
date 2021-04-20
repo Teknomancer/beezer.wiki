@@ -1,6 +1,10 @@
 
 These may be set on the cmake command line or with one of the cmake frontend tools included with cmake(ccmake or cmake-gui)
 
+* `cmake -G Ninja ....`
+
+  Generate `ninja` build files instead of _Makefiles_.  `ninja` is usually significantly faster than `make` at building and rebuilding.
+
 * `CMAKE_BUILD_TYPE`
 
   Set to `Debug` in order to generate binaries with debugging symbols.
